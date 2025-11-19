@@ -1,0 +1,128 @@
+.project-card{
+    width: 928px;
+    background-color: #1F1F1F;
+    border-radius: 8px;
+    margin-bottom: 28px;
+    margin: 0 30px 24px 30px;
+    padding: 0 20px;
+}
+
+.project-header{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin:40px 0 13px 0 ;
+}
+
+.project-name{
+    font-size: 32px;
+    color: #E6E1E3;
+}
+
+.project-url{
+    height: 38px;
+    width: 38px;
+    background-color: #9F86FF;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+.project-url:hover {
+background-color: #B8A0FF; 
+}
+
+.project-url-icon{
+    height: 20px;
+    width: 20px;
+}
+
+.project-desc{
+    font-size: 16px;
+    width: 835px;
+    color: #E6E1E3;
+}
+
+.project-img {
+    max-height: 478px;
+    width: 100%;
+    border-radius: 12px;
+    display: block; /* removes bottom gap caused by inline elements */
+    object-fit: cover; /* optional, keeps the image proportion */
+    margin: 30px 0 20px 0;
+}
+
+.project-tags{
+display: flex;
+gap: 6px;
+}
+.project-tag{
+    height: 23px;
+    width: 100px;
+background-color: #9F86FF;
+border-radius: 12px;
+font-size: 13px;
+color: #1A0056;
+display: flex;
+justify-content: center;
+align-items: center;
+margin-bottom:13px;
+}
+
+
+@media (max-width: 1000px) {
+    .project-card {
+        width: 80vw;
+        padding: 0 16px;
+    }
+
+    
+    .project-header{
+        margin:20px 0 0 0 ;
+    }
+        
+    .project-name{
+        font-size: 18px;
+    }
+
+    .project-url{
+    height: 30px;
+    width: 30px;
+}
+
+
+.project-desc{
+    font-size: 14px;
+    width: auto;
+}
+
+.project-img {
+    height: 300px;
+}
+
+
+.project-url-icon{
+    height: 16px;
+    width: 16px;
+}
+}
+
+@media (max-width: 600px) {
+
+    
+.project-img {
+    height: 190px;
+}
+}
+
+@media (max-width: 340px) {
+
+    
+.project-name{
+    font-size: 16px;
+}
+}
+
